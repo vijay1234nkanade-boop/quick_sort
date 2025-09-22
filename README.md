@@ -208,5 +208,9 @@ before quick sort:
 12	45	56	78	90	
 
 After quick sort
-12	45	56	78	90	
+12	45	56	78	90
+
+![img alt](https://github.com/vijay1234nkanade-boop/Bubble-Sort-Quick-Sort/blob/main/WhatsApp%20Image%202025-09-22%20at%2013.06.08_7c27fafe.jpg?raw=true)
+
+![img alt](https://github.com/vijay1234nkanade-boop/Bubble-Sort-Quick-Sort/blob/main/WhatsApp%20Image%202025-09-22%20at%2013.09.52_b581f700.jpg?raw=true)
 
